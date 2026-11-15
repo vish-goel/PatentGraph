@@ -1,6 +1,4 @@
-# PatentGraph — Patent Litigation Intelligence
-
-Stanford LLM × Law Hackathon #6 · Harvey Challenge
+# PatentGraph — Patent Lit Intelligence
 
 ## Quick Start
 
